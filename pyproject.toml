@@ -1,0 +1,26 @@
+[project]
+name = "biomed-signal"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "datasets>=5.0.1",
+    "hmmlearn>=0.3.3",
+    "librosa>=1.0.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.3",
+    "pandas>=3.0.6",
+    "scikit-learn>=1.9.1",
+    "torch>=2.14.0",
+    "torchaudio>=2.11.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["heldout: scores the held-out test children"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
